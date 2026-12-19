@@ -1,0 +1,5 @@
+# Packages used by the task and the analysis
+# (tested with PsychoPy 2026.2.4, which uses Python 3.11.9)
+psychopy
+pandas
+matplotlib

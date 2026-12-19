@@ -1,0 +1,529 @@
+participant,session,block_order,block_number,block,phase,trial_in_block,word,word_type,is_go,responded,correct,rt,iti
+3,001,3,0,practice_attributes,practice,1,TRAGIC,bad,0,0,1,,1.25
+3,001,3,0,practice_attributes,practice,2,JOYFUL,good,1,1,1,0.4890851250384003,0.5
+3,001,3,0,practice_attributes,practice,3,GLORIOUS,good,1,1,1,0.4157549582887441,0.75
+3,001,3,0,practice_attributes,practice,4,TERRIBLE,bad,0,0,1,,1.25
+3,001,3,0,practice_attributes,practice,5,NASTY,bad,0,0,1,,0.75
+3,001,3,0,practice_attributes,practice,6,WONDERFUL,good,1,1,1,0.4387486249906942,1.0
+3,001,3,0,practice_attributes,practice,7,PLEASURE,good,1,1,1,0.5110926666529849,1.0
+3,001,3,0,practice_attributes,practice,8,HORRIBLE,bad,0,0,1,,1.25
+3,001,3,0,practice_targets,practice,1,ADDICTED MOTHER,mother_addicted,1,1,1,0.45236091664992273,0.75
+3,001,3,0,practice_targets,practice,2,ADDICTED MOTHER,mother_addicted,1,1,1,0.44798091670963913,0.75
+3,001,3,0,practice_targets,practice,3,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,0,practice_targets,practice,4,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,0,practice_targets,practice,5,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,0,practice_targets,practice,6,ADDICTED FATHER,father_addicted,1,1,1,0.4283605417003855,0.75
+3,001,3,0,practice_targets,practice,7,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,0,practice_targets,practice,8,ADDICTED FATHER,father_addicted,1,1,1,0.3832772916648537,1.25
+3,001,3,1,mother_sud_good,warmup,1,HORRIBLE,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,warmup,2,NASTY,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,warmup,3,ADDICTED MOTHER,mother_addicted,0,0,1,,1.25
+3,001,3,1,mother_sud_good,warmup,4,ADDICTED MOTHER,mother_addicted,0,1,0,0.6537840416422114,0.75
+3,001,3,1,mother_sud_good,warmup,5,PLEASURE,good,1,1,1,0.6366287916898727,1.25
+3,001,3,1,mother_sud_good,warmup,6,JOYFUL,good,1,0,0,,0.5
+3,001,3,1,mother_sud_good,warmup,7,PAINFUL,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,warmup,8,MARVELOUS,good,1,1,1,0.5802426666487008,1.0
+3,001,3,1,mother_sud_good,warmup,9,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,1,mother_sud_good,warmup,10,TRAGIC,bad,0,0,1,,1.0
+3,001,3,1,mother_sud_good,warmup,11,HUMILIATE,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,warmup,12,TERRIBLE,bad,0,0,1,,1.0
+3,001,3,1,mother_sud_good,warmup,13,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5860627499641851,0.5
+3,001,3,1,mother_sud_good,warmup,14,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,1,mother_sud_good,warmup,15,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,1,mother_sud_good,warmup,16,GLORIOUS,good,1,1,1,0.5364473334047943,1.0
+3,001,3,1,mother_sud_good,test,17,NASTY,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,18,TRAGIC,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,19,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5758198749972507,1.0
+3,001,3,1,mother_sud_good,test,20,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,1,mother_sud_good,test,21,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5792523333802819,0.5
+3,001,3,1,mother_sud_good,test,22,LOVELY,good,1,1,1,0.5082808333681896,0.75
+3,001,3,1,mother_sud_good,test,23,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,1,mother_sud_good,test,24,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.6919884165981784,1.25
+3,001,3,1,mother_sud_good,test,25,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,1,mother_sud_good,test,26,HORRIBLE,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,27,ADDICTED MOTHER,mother_addicted,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,28,ADDICTED MOTHER,mother_addicted,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,29,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.49113945837598294,1.0
+3,001,3,1,mother_sud_good,test,30,SUPERB,good,1,1,1,0.5739387916401029,0.5
+3,001,3,1,mother_sud_good,test,31,SUPERB,good,1,1,1,0.5649253750452772,0.75
+3,001,3,1,mother_sud_good,test,32,BEAUTIFUL,good,1,1,1,0.4632274166215211,0.75
+3,001,3,1,mother_sud_good,test,33,AGONY,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,34,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.6447676667012274,0.5
+3,001,3,1,mother_sud_good,test,35,PAINFUL,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,36,AWFUL,bad,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,37,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,1,mother_sud_good,test,38,HUMILIATE,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,39,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,40,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,1,mother_sud_good,test,41,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,42,WONDERFUL,good,1,1,1,0.6753390000667423,0.5
+3,001,3,1,mother_sud_good,test,43,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,1,mother_sud_good,test,44,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5348264166386798,1.25
+3,001,3,1,mother_sud_good,test,45,AWFUL,bad,0,0,1,,0.5
+3,001,3,1,mother_sud_good,test,46,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.579626249964349,0.5
+3,001,3,1,mother_sud_good,test,47,GLORIOUS,good,1,0,0,,0.75
+3,001,3,1,mother_sud_good,test,48,PLEASURE,good,1,1,1,0.7353302916744724,1.0
+3,001,3,1,mother_sud_good,test,49,AGONY,bad,0,0,1,,1.25
+3,001,3,1,mother_sud_good,test,50,MARVELOUS,good,1,1,1,0.5586197916418314,1.25
+3,001,3,1,mother_sud_good,test,51,LOVELY,good,1,1,1,0.5482947083655745,0.5
+3,001,3,1,mother_sud_good,test,52,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.4843829582678154,1.25
+3,001,3,1,mother_sud_good,test,53,TERRIBLE,bad,0,1,0,0.6328251666855067,0.5
+3,001,3,1,mother_sud_good,test,54,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5403835834003985,1.25
+3,001,3,1,mother_sud_good,test,55,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5305346250534058,1.25
+3,001,3,1,mother_sud_good,test,56,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.6977374999551103,1.0
+3,001,3,1,mother_sud_good,test,57,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5020864583784714,0.5
+3,001,3,1,mother_sud_good,test,58,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.3988386250566691,1.0
+3,001,3,1,mother_sud_good,test,59,JOYFUL,good,1,1,1,0.5010067082475871,0.5
+3,001,3,1,mother_sud_good,test,60,BEAUTIFUL,good,1,1,1,0.5629303749883547,0.75
+3,001,3,1,mother_sud_good,test,61,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,1,mother_sud_good,test,62,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.6846028749132529,1.25
+3,001,3,1,mother_sud_good,test,63,WONDERFUL,good,1,1,1,0.5569359583314508,0.75
+3,001,3,1,mother_sud_good,test,64,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.48267695831600577,1.0
+3,001,3,2,mother_sud_bad,warmup,1,TRAGIC,bad,1,0,0,,1.25
+3,001,3,2,mother_sud_bad,warmup,2,LOVELY,good,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,warmup,3,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5774388749850914,0.75
+3,001,3,2,mother_sud_bad,warmup,4,PAINFUL,bad,1,1,1,0.49545962491538376,0.5
+3,001,3,2,mother_sud_bad,warmup,5,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.47369812498800457,0.5
+3,001,3,2,mother_sud_bad,warmup,6,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,warmup,7,HUMILIATE,bad,1,1,1,0.6617846665903926,0.5
+3,001,3,2,mother_sud_bad,warmup,8,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.44969404162839055,0.75
+3,001,3,2,mother_sud_bad,warmup,9,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,warmup,10,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,warmup,11,LOVELY,good,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,warmup,12,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5098970832768828,0.75
+3,001,3,2,mother_sud_bad,warmup,13,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.48601083329413086,1.25
+3,001,3,2,mother_sud_bad,warmup,14,GLORIOUS,good,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,warmup,15,TERRIBLE,bad,1,1,1,0.46686562499962747,0.5
+3,001,3,2,mother_sud_bad,warmup,16,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,test,17,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.540907249902375,1.25
+3,001,3,2,mother_sud_bad,test,18,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,19,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,20,PLEASURE,good,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,21,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5159254583995789,0.5
+3,001,3,2,mother_sud_bad,test,22,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.500704791629687,1.25
+3,001,3,2,mother_sud_bad,test,23,HUMILIATE,bad,1,1,1,0.5069696250138804,0.5
+3,001,3,2,mother_sud_bad,test,24,AGONY,bad,1,1,1,0.6263973333407193,0.75
+3,001,3,2,mother_sud_bad,test,25,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,26,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.4832947499817237,1.25
+3,001,3,2,mother_sud_bad,test,27,NASTY,bad,1,1,1,0.4989659166894853,1.0
+3,001,3,2,mother_sud_bad,test,28,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,29,TRAGIC,bad,1,1,1,0.45858624996617436,0.5
+3,001,3,2,mother_sud_bad,test,30,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,test,31,BEAUTIFUL,good,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,32,AWFUL,bad,1,1,1,0.443544749985449,1.25
+3,001,3,2,mother_sud_bad,test,33,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5138428333448246,1.25
+3,001,3,2,mother_sud_bad,test,34,TERRIBLE,bad,1,1,1,0.48916100000496954,0.75
+3,001,3,2,mother_sud_bad,test,35,AGONY,bad,1,1,1,0.590229875058867,0.75
+3,001,3,2,mother_sud_bad,test,36,NASTY,bad,1,1,1,0.45915520831476897,1.0
+3,001,3,2,mother_sud_bad,test,37,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,38,GLORIOUS,good,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,39,WONDERFUL,good,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,40,AWFUL,bad,1,1,1,0.5788707917090505,1.0
+3,001,3,2,mother_sud_bad,test,41,SUPERB,good,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,test,42,HORRIBLE,bad,1,1,1,0.5295019582845271,1.0
+3,001,3,2,mother_sud_bad,test,43,MARVELOUS,good,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,44,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.6703862083377317,1.0
+3,001,3,2,mother_sud_bad,test,45,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,46,PLEASURE,good,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,test,47,ADDICTED MOTHER,mother_addicted,0,0,1,,0.5
+3,001,3,2,mother_sud_bad,test,48,JOYFUL,good,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,test,49,HORRIBLE,bad,1,1,1,0.5348213750403374,1.25
+3,001,3,2,mother_sud_bad,test,50,ADDICTED MOTHER,mother_addicted,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,test,51,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5022676667431369,0.75
+3,001,3,2,mother_sud_bad,test,52,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.46519020828418434,0.75
+3,001,3,2,mother_sud_bad,test,53,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.4233283749781549,1.25
+3,001,3,2,mother_sud_bad,test,54,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.5343942083418369,1.0
+3,001,3,2,mother_sud_bad,test,55,BEAUTIFUL,good,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,test,56,PAINFUL,bad,1,1,1,0.7003887500613928,1.0
+3,001,3,2,mother_sud_bad,test,57,JOYFUL,good,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,test,58,MARVELOUS,good,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,59,ADDICTED MOTHER,mother_addicted,0,0,1,,0.75
+3,001,3,2,mother_sud_bad,test,60,SUPERB,good,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,61,ADDICTED MOTHER,mother_addicted,0,0,1,,1.0
+3,001,3,2,mother_sud_bad,test,62,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1,1,1,0.47910870832856745,0.5
+3,001,3,2,mother_sud_bad,test,63,WONDERFUL,good,0,0,1,,1.25
+3,001,3,2,mother_sud_bad,test,64,ADDICTED MOTHER,mother_addicted,0,0,1,,1.25
+3,001,3,3,mother_addicted_bad,warmup,1,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,warmup,2,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,warmup,3,HUMILIATE,bad,1,1,1,0.5334357083775103,1.25
+3,001,3,3,mother_addicted_bad,warmup,4,WONDERFUL,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,warmup,5,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,warmup,6,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,warmup,7,AGONY,bad,1,1,1,0.577432791586034,0.75
+3,001,3,3,mother_addicted_bad,warmup,8,PAINFUL,bad,1,1,1,0.5029546250589192,0.75
+3,001,3,3,mother_addicted_bad,warmup,9,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,warmup,10,PAINFUL,bad,1,1,1,0.5125772083410993,1.25
+3,001,3,3,mother_addicted_bad,warmup,11,ADDICTED MOTHER,mother_addicted,1,0,0,,0.5
+3,001,3,3,mother_addicted_bad,warmup,12,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,warmup,13,SUPERB,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,warmup,14,GLORIOUS,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,warmup,15,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,warmup,16,NASTY,bad,1,1,1,0.5673951666103676,0.5
+3,001,3,3,mother_addicted_bad,test,17,ADDICTED MOTHER,mother_addicted,1,0,0,,1.0
+3,001,3,3,mother_addicted_bad,test,18,ADDICTED MOTHER,mother_addicted,1,0,0,,1.25
+3,001,3,3,mother_addicted_bad,test,19,ADDICTED MOTHER,mother_addicted,1,1,1,0.46122595842462033,0.75
+3,001,3,3,mother_addicted_bad,test,20,BEAUTIFUL,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,test,21,PLEASURE,good,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,22,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,test,23,TRAGIC,bad,1,1,1,0.6574847917072475,0.75
+3,001,3,3,mother_addicted_bad,test,24,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,25,PLEASURE,good,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,26,ADDICTED MOTHER,mother_addicted,1,1,1,0.5477858749218285,0.5
+3,001,3,3,mother_addicted_bad,test,27,AWFUL,bad,1,1,1,0.470527833327651,1.25
+3,001,3,3,mother_addicted_bad,test,28,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,3,mother_addicted_bad,test,29,GLORIOUS,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,test,30,HORRIBLE,bad,1,1,1,0.506906958296895,0.5
+3,001,3,3,mother_addicted_bad,test,31,ADDICTED MOTHER,mother_addicted,1,1,1,0.46816987497732043,1.0
+3,001,3,3,mother_addicted_bad,test,32,AGONY,bad,1,1,1,0.5214830415789038,1.0
+3,001,3,3,mother_addicted_bad,test,33,ADDICTED MOTHER,mother_addicted,1,1,1,0.5104117499431595,0.75
+3,001,3,3,mother_addicted_bad,test,34,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,test,35,MARVELOUS,good,0,0,1,,1.0
+3,001,3,3,mother_addicted_bad,test,36,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,37,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,38,ADDICTED MOTHER,mother_addicted,1,1,1,0.5036549583310261,0.5
+3,001,3,3,mother_addicted_bad,test,39,WONDERFUL,good,0,0,1,,1.25
+3,001,3,3,mother_addicted_bad,test,40,ADDICTED MOTHER,mother_addicted,1,1,1,0.5236358749680221,1.25
+3,001,3,3,mother_addicted_bad,test,41,NASTY,bad,1,1,1,0.5133473334135488,0.5
+3,001,3,3,mother_addicted_bad,test,42,LOVELY,good,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,43,HORRIBLE,bad,1,1,1,0.4977858334314078,1.25
+3,001,3,3,mother_addicted_bad,test,44,ADDICTED MOTHER,mother_addicted,1,1,1,0.5985613749362528,1.25
+3,001,3,3,mother_addicted_bad,test,45,ADDICTED MOTHER,mother_addicted,1,1,1,0.4675131250405684,1.25
+3,001,3,3,mother_addicted_bad,test,46,TRAGIC,bad,1,1,1,0.7302960000233725,1.25
+3,001,3,3,mother_addicted_bad,test,47,TERRIBLE,bad,1,1,1,0.6379337083781138,1.25
+3,001,3,3,mother_addicted_bad,test,48,JOYFUL,good,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,49,AWFUL,bad,1,1,1,0.630593458423391,1.0
+3,001,3,3,mother_addicted_bad,test,50,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,51,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,52,ADDICTED MOTHER,mother_addicted,1,1,1,0.6601817499613389,1.25
+3,001,3,3,mother_addicted_bad,test,53,ADDICTED MOTHER,mother_addicted,1,1,1,0.5314618333941326,0.75
+3,001,3,3,mother_addicted_bad,test,54,ADDICTED MOTHER,mother_addicted,1,1,1,0.558227083296515,1.0
+3,001,3,3,mother_addicted_bad,test,55,MARVELOUS,good,0,0,1,,1.25
+3,001,3,3,mother_addicted_bad,test,56,BEAUTIFUL,good,0,0,1,,0.5
+3,001,3,3,mother_addicted_bad,test,57,JOYFUL,good,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,58,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,59,TERRIBLE,bad,1,1,1,0.456040708348155,0.75
+3,001,3,3,mother_addicted_bad,test,60,LOVELY,good,0,0,1,,0.75
+3,001,3,3,mother_addicted_bad,test,61,HUMILIATE,bad,1,1,1,0.5655318333301693,0.75
+3,001,3,3,mother_addicted_bad,test,62,ADDICTED MOTHER,mother_addicted,1,1,1,0.6887143333442509,1.25
+3,001,3,3,mother_addicted_bad,test,63,ADDICTED MOTHER,mother_addicted,1,1,1,0.5424249166389927,1.0
+3,001,3,3,mother_addicted_bad,test,64,SUPERB,good,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,warmup,1,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,warmup,2,JOYFUL,good,1,1,1,0.48594404163304716,1.25
+3,001,3,4,mother_addicted_good,warmup,3,HUMILIATE,bad,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,warmup,4,SUPERB,good,1,1,1,0.5411223750561476,1.25
+3,001,3,4,mother_addicted_good,warmup,5,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,warmup,6,PLEASURE,good,1,1,1,0.5042200000025332,0.5
+3,001,3,4,mother_addicted_good,warmup,7,HORRIBLE,bad,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,warmup,8,AWFUL,bad,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,warmup,9,JOYFUL,good,1,1,1,0.5003381666028872,0.75
+3,001,3,4,mother_addicted_good,warmup,10,AGONY,bad,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,warmup,11,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,warmup,12,PAINFUL,bad,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,warmup,13,TERRIBLE,bad,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,warmup,14,ADDICTED MOTHER,mother_addicted,1,0,0,,1.0
+3,001,3,4,mother_addicted_good,warmup,15,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,warmup,16,NASTY,bad,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,17,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,test,18,BEAUTIFUL,good,1,1,1,0.520704000024125,1.0
+3,001,3,4,mother_addicted_good,test,19,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,20,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,test,21,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,4,mother_addicted_good,test,22,SUPERB,good,1,1,1,0.4750047499546781,0.5
+3,001,3,4,mother_addicted_good,test,23,NASTY,bad,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,24,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,25,ADDICTED MOTHER,mother_addicted,1,1,1,0.6065870416350663,1.25
+3,001,3,4,mother_addicted_good,test,26,ADDICTED MOTHER,mother_addicted,1,1,1,0.5056052500149235,1.25
+3,001,3,4,mother_addicted_good,test,27,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,test,28,MARVELOUS,good,1,0,0,,1.0
+3,001,3,4,mother_addicted_good,test,29,ADDICTED MOTHER,mother_addicted,1,1,1,0.4349927082657814,0.5
+3,001,3,4,mother_addicted_good,test,30,ADDICTED MOTHER,mother_addicted,1,1,1,0.42624970828182995,1.25
+3,001,3,4,mother_addicted_good,test,31,ADDICTED MOTHER,mother_addicted,1,1,1,0.5806849583750591,1.0
+3,001,3,4,mother_addicted_good,test,32,ADDICTED MOTHER,mother_addicted,1,1,1,0.5234373332932591,0.5
+3,001,3,4,mother_addicted_good,test,33,LOVELY,good,1,1,1,0.6464798332890496,0.5
+3,001,3,4,mother_addicted_good,test,34,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,test,35,ADDICTED MOTHER,mother_addicted,1,1,1,0.37173233332578093,0.75
+3,001,3,4,mother_addicted_good,test,36,ADDICTED MOTHER,mother_addicted,1,1,1,0.5528125000419095,1.0
+3,001,3,4,mother_addicted_good,test,37,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,0.5
+3,001,3,4,mother_addicted_good,test,38,TRAGIC,bad,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,test,39,AGONY,bad,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,40,BEAUTIFUL,good,1,1,1,0.5383202916709706,0.75
+3,001,3,4,mother_addicted_good,test,41,AWFUL,bad,0,0,1,,0.5
+3,001,3,4,mother_addicted_good,test,42,ADDICTED MOTHER,mother_addicted,1,1,1,0.5215673332568258,0.75
+3,001,3,4,mother_addicted_good,test,43,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,test,44,ADDICTED MOTHER,mother_addicted,1,1,1,0.5067549999803305,1.25
+3,001,3,4,mother_addicted_good,test,45,ADDICTED MOTHER,mother_addicted,1,1,1,0.6187994166975841,1.25
+3,001,3,4,mother_addicted_good,test,46,HUMILIATE,bad,0,0,1,,0.75
+3,001,3,4,mother_addicted_good,test,47,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,test,48,HORRIBLE,bad,0,1,0,0.4086649166420102,0.5
+3,001,3,4,mother_addicted_good,test,49,TRAGIC,bad,0,0,1,,0.5
+3,001,3,4,mother_addicted_good,test,50,PAINFUL,bad,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,51,ADDICTED MOTHER,mother_addicted,1,1,1,0.5320610833587125,0.5
+3,001,3,4,mother_addicted_good,test,52,LOVELY,good,1,1,1,0.5100968333426863,1.0
+3,001,3,4,mother_addicted_good,test,53,WONDERFUL,good,1,1,1,0.6638317499309778,1.25
+3,001,3,4,mother_addicted_good,test,54,WONDERFUL,good,1,1,1,0.5614687916822731,0.75
+3,001,3,4,mother_addicted_good,test,55,ADDICTED MOTHER,mother_addicted,1,1,1,0.675268999999389,0.75
+3,001,3,4,mother_addicted_good,test,56,MARVELOUS,good,1,1,1,0.5371430000523105,0.5
+3,001,3,4,mother_addicted_good,test,57,ADDICTED MOTHER,mother_addicted,1,1,1,0.6407200415851548,1.0
+3,001,3,4,mother_addicted_good,test,58,ADDICTED MOTHER,mother_addicted,1,1,1,0.4760983750456944,0.5
+3,001,3,4,mother_addicted_good,test,59,PLEASURE,good,1,1,1,0.6156303334282711,1.25
+3,001,3,4,mother_addicted_good,test,60,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.25
+3,001,3,4,mother_addicted_good,test,61,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0,0,1,,1.0
+3,001,3,4,mother_addicted_good,test,62,GLORIOUS,good,1,1,1,0.4723612084053457,0.75
+3,001,3,4,mother_addicted_good,test,63,GLORIOUS,good,1,1,1,0.7186367500107735,1.25
+3,001,3,4,mother_addicted_good,test,64,TERRIBLE,bad,0,1,0,0.5389356249943376,0.5
+3,001,3,5,father_sud_good,warmup,1,NASTY,bad,0,0,1,,0.75
+3,001,3,5,father_sud_good,warmup,2,AWFUL,bad,0,0,1,,1.25
+3,001,3,5,father_sud_good,warmup,3,TERRIBLE,bad,0,0,1,,0.5
+3,001,3,5,father_sud_good,warmup,4,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.48670037498231977,1.0
+3,001,3,5,father_sud_good,warmup,5,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,warmup,6,MARVELOUS,good,1,1,1,0.4395524583524093,0.75
+3,001,3,5,father_sud_good,warmup,7,LOVELY,good,1,1,1,0.49800108326599,1.25
+3,001,3,5,father_sud_good,warmup,8,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.49734820832964033,0.75
+3,001,3,5,father_sud_good,warmup,9,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5254545416682959,0.5
+3,001,3,5,father_sud_good,warmup,10,HORRIBLE,bad,0,0,1,,1.25
+3,001,3,5,father_sud_good,warmup,11,SUPERB,good,1,1,1,0.5054342499934137,0.5
+3,001,3,5,father_sud_good,warmup,12,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,5,father_sud_good,warmup,13,GLORIOUS,good,1,1,1,0.5129321666900069,1.25
+3,001,3,5,father_sud_good,warmup,14,TERRIBLE,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,warmup,15,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.6317169166868553,1.0
+3,001,3,5,father_sud_good,warmup,16,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5326790000544861,1.0
+3,001,3,5,father_sud_good,test,17,GLORIOUS,good,1,1,1,0.46538066666107625,0.75
+3,001,3,5,father_sud_good,test,18,WONDERFUL,good,1,1,1,0.44742370839230716,1.25
+3,001,3,5,father_sud_good,test,19,WONDERFUL,good,1,1,1,0.48880316666327417,1.25
+3,001,3,5,father_sud_good,test,20,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,0,0,,1.0
+3,001,3,5,father_sud_good,test,21,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,22,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5205609999829903,1.25
+3,001,3,5,father_sud_good,test,23,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,5,father_sud_good,test,24,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,5,father_sud_good,test,25,BEAUTIFUL,good,1,1,1,0.5643552916590124,0.5
+3,001,3,5,father_sud_good,test,26,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,5,father_sud_good,test,27,BEAUTIFUL,good,1,1,1,0.5712940000230446,0.75
+3,001,3,5,father_sud_good,test,28,MARVELOUS,good,1,1,1,0.4926269999705255,0.75
+3,001,3,5,father_sud_good,test,29,AGONY,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,30,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.4439584583742544,0.5
+3,001,3,5,father_sud_good,test,31,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.4722494166344404,0.5
+3,001,3,5,father_sud_good,test,32,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,33,PLEASURE,good,1,1,1,0.5805166667560115,1.0
+3,001,3,5,father_sud_good,test,34,TRAGIC,bad,0,0,1,,0.75
+3,001,3,5,father_sud_good,test,35,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.45858583331573755,0.75
+3,001,3,5,father_sud_good,test,36,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.3393309999955818,0.5
+3,001,3,5,father_sud_good,test,37,HUMILIATE,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,38,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,39,PAINFUL,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,40,AGONY,bad,0,0,1,,1.25
+3,001,3,5,father_sud_good,test,41,JOYFUL,good,1,1,1,0.5137628333177418,1.25
+3,001,3,5,father_sud_good,test,42,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,43,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,44,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5618740416830406,1.0
+3,001,3,5,father_sud_good,test,45,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.557506833341904,1.25
+3,001,3,5,father_sud_good,test,46,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,47,LOVELY,good,1,1,1,0.44724354159552604,1.25
+3,001,3,5,father_sud_good,test,48,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.6037437083432451,0.75
+3,001,3,5,father_sud_good,test,49,SUPERB,good,1,1,1,0.5027885833987966,1.25
+3,001,3,5,father_sud_good,test,50,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,51,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,5,father_sud_good,test,52,NASTY,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,53,PAINFUL,bad,0,0,1,,1.25
+3,001,3,5,father_sud_good,test,54,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.48010995832737535,0.5
+3,001,3,5,father_sud_good,test,55,JOYFUL,good,1,1,1,0.5235360416118056,0.75
+3,001,3,5,father_sud_good,test,56,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,5,father_sud_good,test,57,TRAGIC,bad,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,58,AWFUL,bad,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,59,HORRIBLE,bad,0,0,1,,0.5
+3,001,3,5,father_sud_good,test,60,PLEASURE,good,1,1,1,0.49514537502545863,0.75
+3,001,3,5,father_sud_good,test,61,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,5,father_sud_good,test,62,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,5,father_sud_good,test,63,HUMILIATE,bad,0,0,1,,0.75
+3,001,3,5,father_sud_good,test,64,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5804843333316967,1.0
+3,001,3,6,father_sud_bad,warmup,1,AWFUL,bad,1,1,1,0.4608603750821203,0.5
+3,001,3,6,father_sud_bad,warmup,2,HORRIBLE,bad,1,1,1,0.5257125000935048,1.25
+3,001,3,6,father_sud_bad,warmup,3,BEAUTIFUL,good,0,0,1,,0.5
+3,001,3,6,father_sud_bad,warmup,4,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,6,father_sud_bad,warmup,5,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.4400652083568275,0.75
+3,001,3,6,father_sud_bad,warmup,6,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5130308750085533,1.0
+3,001,3,6,father_sud_bad,warmup,7,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,6,father_sud_bad,warmup,8,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5456666249083355,0.5
+3,001,3,6,father_sud_bad,warmup,9,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5425452499184757,1.25
+3,001,3,6,father_sud_bad,warmup,10,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,6,father_sud_bad,warmup,11,NASTY,bad,1,1,1,0.5553763333009556,1.25
+3,001,3,6,father_sud_bad,warmup,12,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5498610417125747,0.75
+3,001,3,6,father_sud_bad,warmup,13,BEAUTIFUL,good,0,0,1,,0.75
+3,001,3,6,father_sud_bad,warmup,14,PLEASURE,good,0,0,1,,0.75
+3,001,3,6,father_sud_bad,warmup,15,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.524494000012055,1.25
+3,001,3,6,father_sud_bad,warmup,16,HUMILIATE,bad,1,1,1,0.6080362916691229,1.25
+3,001,3,6,father_sud_bad,test,17,NASTY,bad,1,1,1,0.5245325833093375,1.0
+3,001,3,6,father_sud_bad,test,18,TERRIBLE,bad,1,1,1,0.48132825002539903,1.25
+3,001,3,6,father_sud_bad,test,19,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,20,WONDERFUL,good,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,21,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5534145416459069,1.25
+3,001,3,6,father_sud_bad,test,22,TRAGIC,bad,1,1,1,0.5781848332844675,0.5
+3,001,3,6,father_sud_bad,test,23,HUMILIATE,bad,1,1,1,0.5518500417238101,1.0
+3,001,3,6,father_sud_bad,test,24,TRAGIC,bad,1,1,1,0.3889223749283701,1.0
+3,001,3,6,father_sud_bad,test,25,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5143611250678077,1.0
+3,001,3,6,father_sud_bad,test,26,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,27,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5187658333452418,0.75
+3,001,3,6,father_sud_bad,test,28,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5483524167211726,1.25
+3,001,3,6,father_sud_bad,test,29,MARVELOUS,good,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,30,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,31,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,32,AGONY,bad,1,1,1,0.5179606250021607,0.75
+3,001,3,6,father_sud_bad,test,33,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,0,0,,1.25
+3,001,3,6,father_sud_bad,test,34,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5202238749479875,0.5
+3,001,3,6,father_sud_bad,test,35,JOYFUL,good,0,0,1,,1.25
+3,001,3,6,father_sud_bad,test,36,SUPERB,good,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,37,TERRIBLE,bad,1,1,1,0.47861137508880347,1.0
+3,001,3,6,father_sud_bad,test,38,HORRIBLE,bad,1,1,1,0.5220927499467507,0.75
+3,001,3,6,father_sud_bad,test,39,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,40,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,41,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,42,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.4741908333962783,1.25
+3,001,3,6,father_sud_bad,test,43,PAINFUL,bad,1,1,1,0.5251546666258946,0.5
+3,001,3,6,father_sud_bad,test,44,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5040356250246987,0.75
+3,001,3,6,father_sud_bad,test,45,LOVELY,good,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,46,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,47,ADDICTED FATHER,father_addicted,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,48,JOYFUL,good,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,49,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5185330000240356,0.5
+3,001,3,6,father_sud_bad,test,50,GLORIOUS,good,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,51,AWFUL,bad,1,1,1,0.5193368749460205,0.5
+3,001,3,6,father_sud_bad,test,52,ADDICTED FATHER,father_addicted,0,0,1,,0.5
+3,001,3,6,father_sud_bad,test,53,MARVELOUS,good,0,0,1,,1.25
+3,001,3,6,father_sud_bad,test,54,GLORIOUS,good,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,55,PLEASURE,good,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,56,SUPERB,good,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,57,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1,1,1,0.5117021666374058,0.75
+3,001,3,6,father_sud_bad,test,58,WONDERFUL,good,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,59,PAINFUL,bad,1,1,1,0.5502428750041872,1.25
+3,001,3,6,father_sud_bad,test,60,LOVELY,good,0,0,1,,0.75
+3,001,3,6,father_sud_bad,test,61,ADDICTED FATHER,father_addicted,0,0,1,,1.25
+3,001,3,6,father_sud_bad,test,62,AGONY,bad,1,1,1,0.5007628332823515,1.0
+3,001,3,6,father_sud_bad,test,63,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,6,father_sud_bad,test,64,ADDICTED FATHER,father_addicted,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,warmup,1,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,warmup,2,TERRIBLE,bad,1,1,1,0.5789046250283718,1.25
+3,001,3,7,father_addicted_bad,warmup,3,ADDICTED FATHER,father_addicted,1,1,1,0.5556258333381265,0.5
+3,001,3,7,father_addicted_bad,warmup,4,AWFUL,bad,1,1,1,0.46676149999257177,0.5
+3,001,3,7,father_addicted_bad,warmup,5,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,warmup,6,JOYFUL,good,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,warmup,7,BEAUTIFUL,good,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,warmup,8,JOYFUL,good,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,warmup,9,HUMILIATE,bad,1,1,1,0.6201977499295026,0.5
+3,001,3,7,father_addicted_bad,warmup,10,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,warmup,11,AGONY,bad,1,1,1,0.6077661666786298,0.75
+3,001,3,7,father_addicted_bad,warmup,12,HUMILIATE,bad,1,1,1,0.5233180000213906,0.75
+3,001,3,7,father_addicted_bad,warmup,13,ADDICTED FATHER,father_addicted,1,1,1,0.6071691249962896,1.25
+3,001,3,7,father_addicted_bad,warmup,14,NASTY,bad,1,1,1,0.4499140832340345,1.0
+3,001,3,7,father_addicted_bad,warmup,15,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,warmup,16,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,17,HORRIBLE,bad,1,1,1,0.4768469166010618,0.75
+3,001,3,7,father_addicted_bad,test,18,NASTY,bad,1,1,1,0.45843004167545587,0.5
+3,001,3,7,father_addicted_bad,test,19,ADDICTED FATHER,father_addicted,1,1,1,0.5582256250781938,0.75
+3,001,3,7,father_addicted_bad,test,20,BEAUTIFUL,good,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,21,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,22,GLORIOUS,good,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,23,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,24,SUPERB,good,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,test,25,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,26,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,27,MARVELOUS,good,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,28,GLORIOUS,good,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,test,29,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,test,30,TERRIBLE,bad,1,1,1,0.46953670831862837,1.0
+3,001,3,7,father_addicted_bad,test,31,HORRIBLE,bad,1,1,1,0.4710885416716337,0.5
+3,001,3,7,father_addicted_bad,test,32,ADDICTED FATHER,father_addicted,1,0,0,,0.75
+3,001,3,7,father_addicted_bad,test,33,PLEASURE,good,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,34,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,35,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,36,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,37,ADDICTED FATHER,father_addicted,1,1,1,0.4472543749725446,1.25
+3,001,3,7,father_addicted_bad,test,38,SUPERB,good,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,39,ADDICTED FATHER,father_addicted,1,1,1,0.5739649583119899,0.5
+3,001,3,7,father_addicted_bad,test,40,AWFUL,bad,1,1,1,0.46377620834391564,0.75
+3,001,3,7,father_addicted_bad,test,41,TRAGIC,bad,1,1,1,0.5195276666199788,1.25
+3,001,3,7,father_addicted_bad,test,42,ADDICTED FATHER,father_addicted,1,1,1,0.541828166693449,1.0
+3,001,3,7,father_addicted_bad,test,43,PAINFUL,bad,1,1,1,0.4243710832670331,1.25
+3,001,3,7,father_addicted_bad,test,44,PLEASURE,good,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,45,ADDICTED FATHER,father_addicted,1,1,1,0.4580317917279899,1.0
+3,001,3,7,father_addicted_bad,test,46,LOVELY,good,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,47,ADDICTED FATHER,father_addicted,1,1,1,0.4874863749137148,1.25
+3,001,3,7,father_addicted_bad,test,48,WONDERFUL,good,0,0,1,,1.25
+3,001,3,7,father_addicted_bad,test,49,ADDICTED FATHER,father_addicted,1,1,1,0.38627379166428,1.0
+3,001,3,7,father_addicted_bad,test,50,ADDICTED FATHER,father_addicted,1,1,1,0.4089672500267625,1.0
+3,001,3,7,father_addicted_bad,test,51,ADDICTED FATHER,father_addicted,1,1,1,0.4124591250438243,1.0
+3,001,3,7,father_addicted_bad,test,52,LOVELY,good,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,53,ADDICTED FATHER,father_addicted,1,1,1,0.36208429164253175,0.5
+3,001,3,7,father_addicted_bad,test,54,TRAGIC,bad,1,1,1,0.4398164583835751,1.0
+3,001,3,7,father_addicted_bad,test,55,MARVELOUS,good,0,0,1,,1.0
+3,001,3,7,father_addicted_bad,test,56,ADDICTED FATHER,father_addicted,1,1,1,0.44024454161990434,1.25
+3,001,3,7,father_addicted_bad,test,57,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,58,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,7,father_addicted_bad,test,59,PAINFUL,bad,1,1,1,0.4141538334079087,1.25
+3,001,3,7,father_addicted_bad,test,60,ADDICTED FATHER,father_addicted,1,1,1,0.3945030417526141,1.0
+3,001,3,7,father_addicted_bad,test,61,ADDICTED FATHER,father_addicted,1,1,1,0.3878545416519046,1.0
+3,001,3,7,father_addicted_bad,test,62,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,7,father_addicted_bad,test,63,AGONY,bad,1,1,1,0.44818899990059435,1.25
+3,001,3,7,father_addicted_bad,test,64,WONDERFUL,good,0,0,1,,1.25
+3,001,3,8,father_addicted_good,warmup,1,WONDERFUL,good,1,1,1,0.4462483333190903,0.75
+3,001,3,8,father_addicted_good,warmup,2,ADDICTED FATHER,father_addicted,1,1,1,0.323523833299987,0.75
+3,001,3,8,father_addicted_good,warmup,3,LOVELY,good,1,1,1,0.38367445836775005,1.0
+3,001,3,8,father_addicted_good,warmup,4,ADDICTED FATHER,father_addicted,1,1,1,0.5272783749969676,1.0
+3,001,3,8,father_addicted_good,warmup,5,LOVELY,good,1,1,1,0.45922670839354396,0.5
+3,001,3,8,father_addicted_good,warmup,6,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,8,father_addicted_good,warmup,7,ADDICTED FATHER,father_addicted,1,1,1,0.48375762498471886,1.25
+3,001,3,8,father_addicted_good,warmup,8,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,8,father_addicted_good,warmup,9,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,8,father_addicted_good,warmup,10,ADDICTED FATHER,father_addicted,1,1,1,0.3773021249799058,1.0
+3,001,3,8,father_addicted_good,warmup,11,MARVELOUS,good,1,1,1,0.3889777499716729,1.0
+3,001,3,8,father_addicted_good,warmup,12,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,8,father_addicted_good,warmup,13,AWFUL,bad,0,0,1,,0.5
+3,001,3,8,father_addicted_good,warmup,14,ADDICTED FATHER,father_addicted,1,1,1,0.4918867499800399,1.0
+3,001,3,8,father_addicted_good,warmup,15,HORRIBLE,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,warmup,16,BEAUTIFUL,good,1,1,1,0.43137220828793943,0.5
+3,001,3,8,father_addicted_good,test,17,ADDICTED FATHER,father_addicted,1,1,1,0.5920344584155828,0.75
+3,001,3,8,father_addicted_good,test,18,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,19,HUMILIATE,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,20,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,21,SUPERB,good,1,1,1,0.4495937083847821,1.0
+3,001,3,8,father_addicted_good,test,22,GLORIOUS,good,1,1,1,0.4781305833021179,1.0
+3,001,3,8,father_addicted_good,test,23,ADDICTED FATHER,father_addicted,1,1,1,0.5137905000010505,1.25
+3,001,3,8,father_addicted_good,test,24,JOYFUL,good,1,1,1,0.4957396666286513,0.75
+3,001,3,8,father_addicted_good,test,25,TERRIBLE,bad,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,26,TERRIBLE,bad,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,27,TRAGIC,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,28,ADDICTED FATHER,father_addicted,1,0,0,,1.25
+3,001,3,8,father_addicted_good,test,29,AGONY,bad,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,30,PLEASURE,good,1,1,1,0.4800454583019018,1.25
+3,001,3,8,father_addicted_good,test,31,ADDICTED FATHER,father_addicted,1,1,1,0.5717945833457634,0.5
+3,001,3,8,father_addicted_good,test,32,NASTY,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,33,PAINFUL,bad,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,34,NASTY,bad,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,35,BEAUTIFUL,good,1,1,1,0.4098901250399649,1.25
+3,001,3,8,father_addicted_good,test,36,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,37,HUMILIATE,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,38,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,39,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,40,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,41,AGONY,bad,0,0,1,,0.5
+3,001,3,8,father_addicted_good,test,42,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.75
+3,001,3,8,father_addicted_good,test,43,ADDICTED FATHER,father_addicted,1,1,1,0.7133128333371133,1.0
+3,001,3,8,father_addicted_good,test,44,PLEASURE,good,1,1,1,0.45641529164277017,0.75
+3,001,3,8,father_addicted_good,test,45,ADDICTED FATHER,father_addicted,1,1,1,0.4729421667288989,1.25
+3,001,3,8,father_addicted_good,test,46,ADDICTED FATHER,father_addicted,1,1,1,0.43923637503758073,0.75
+3,001,3,8,father_addicted_good,test,47,SUPERB,good,1,1,1,0.5097502917051315,0.5
+3,001,3,8,father_addicted_good,test,48,ADDICTED FATHER,father_addicted,1,1,1,0.38829120830632746,0.5
+3,001,3,8,father_addicted_good,test,49,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,50,AWFUL,bad,0,1,0,0.3831314999843016,0.5
+3,001,3,8,father_addicted_good,test,51,JOYFUL,good,1,1,1,0.49749599990900606,0.5
+3,001,3,8,father_addicted_good,test,52,WONDERFUL,good,1,1,1,0.46897387504577637,0.75
+3,001,3,8,father_addicted_good,test,53,ADDICTED FATHER,father_addicted,1,1,1,0.5825197916710749,0.5
+3,001,3,8,father_addicted_good,test,54,TRAGIC,bad,0,0,1,,1.25
+3,001,3,8,father_addicted_good,test,55,ADDICTED FATHER,father_addicted,1,1,1,0.6293908333173022,0.75
+3,001,3,8,father_addicted_good,test,56,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,57,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5
+3,001,3,8,father_addicted_good,test,58,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,59,ADDICTED FATHER,father_addicted,1,1,1,0.46119016665033996,1.0
+3,001,3,8,father_addicted_good,test,60,PAINFUL,bad,0,0,1,,0.5
+3,001,3,8,father_addicted_good,test,61,MARVELOUS,good,1,1,1,0.46027762501034886,0.5
+3,001,3,8,father_addicted_good,test,62,GLORIOUS,good,1,1,1,0.4459725000197068,0.75
+3,001,3,8,father_addicted_good,test,63,HORRIBLE,bad,0,0,1,,1.0
+3,001,3,8,father_addicted_good,test,64,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0,0,1,,0.5

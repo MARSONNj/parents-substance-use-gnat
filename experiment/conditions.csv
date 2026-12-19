@@ -1,0 +1,273 @@
+block,word,word_type,is_go
+practice_attributes,WONDERFUL,good,1
+practice_attributes,GLORIOUS,good,1
+practice_attributes,JOYFUL,good,1
+practice_attributes,PLEASURE,good,1
+practice_attributes,TERRIBLE,bad,0
+practice_attributes,HORRIBLE,bad,0
+practice_attributes,NASTY,bad,0
+practice_attributes,TRAGIC,bad,0
+practice_targets,ADDICTED MOTHER,mother_addicted,1
+practice_targets,ADDICTED MOTHER,mother_addicted,1
+practice_targets,ADDICTED FATHER,father_addicted,1
+practice_targets,ADDICTED FATHER,father_addicted,1
+practice_targets,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+practice_targets,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+practice_targets,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+practice_targets,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_bad,TERRIBLE,bad,1
+mother_addicted_bad,HORRIBLE,bad,1
+mother_addicted_bad,NASTY,bad,1
+mother_addicted_bad,TRAGIC,bad,1
+mother_addicted_bad,AWFUL,bad,1
+mother_addicted_bad,PAINFUL,bad,1
+mother_addicted_bad,HUMILIATE,bad,1
+mother_addicted_bad,AGONY,bad,1
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_bad,WONDERFUL,good,0
+mother_addicted_bad,GLORIOUS,good,0
+mother_addicted_bad,JOYFUL,good,0
+mother_addicted_bad,PLEASURE,good,0
+mother_addicted_bad,SUPERB,good,0
+mother_addicted_bad,BEAUTIFUL,good,0
+mother_addicted_bad,LOVELY,good,0
+mother_addicted_bad,MARVELOUS,good,0
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,ADDICTED MOTHER,mother_addicted,1
+mother_addicted_good,WONDERFUL,good,1
+mother_addicted_good,GLORIOUS,good,1
+mother_addicted_good,JOYFUL,good,1
+mother_addicted_good,PLEASURE,good,1
+mother_addicted_good,SUPERB,good,1
+mother_addicted_good,BEAUTIFUL,good,1
+mother_addicted_good,LOVELY,good,1
+mother_addicted_good,MARVELOUS,good,1
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,0
+mother_addicted_good,TERRIBLE,bad,0
+mother_addicted_good,HORRIBLE,bad,0
+mother_addicted_good,NASTY,bad,0
+mother_addicted_good,TRAGIC,bad,0
+mother_addicted_good,AWFUL,bad,0
+mother_addicted_good,PAINFUL,bad,0
+mother_addicted_good,HUMILIATE,bad,0
+mother_addicted_good,AGONY,bad,0
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_bad,TERRIBLE,bad,1
+mother_sud_bad,HORRIBLE,bad,1
+mother_sud_bad,NASTY,bad,1
+mother_sud_bad,TRAGIC,bad,1
+mother_sud_bad,AWFUL,bad,1
+mother_sud_bad,PAINFUL,bad,1
+mother_sud_bad,HUMILIATE,bad,1
+mother_sud_bad,AGONY,bad,1
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,ADDICTED MOTHER,mother_addicted,0
+mother_sud_bad,WONDERFUL,good,0
+mother_sud_bad,GLORIOUS,good,0
+mother_sud_bad,JOYFUL,good,0
+mother_sud_bad,PLEASURE,good,0
+mother_sud_bad,SUPERB,good,0
+mother_sud_bad,BEAUTIFUL,good,0
+mother_sud_bad,LOVELY,good,0
+mother_sud_bad,MARVELOUS,good,0
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,MOTHER WITH A SUBSTANCE USE DISORDER,mother_sud,1
+mother_sud_good,WONDERFUL,good,1
+mother_sud_good,GLORIOUS,good,1
+mother_sud_good,JOYFUL,good,1
+mother_sud_good,PLEASURE,good,1
+mother_sud_good,SUPERB,good,1
+mother_sud_good,BEAUTIFUL,good,1
+mother_sud_good,LOVELY,good,1
+mother_sud_good,MARVELOUS,good,1
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,ADDICTED MOTHER,mother_addicted,0
+mother_sud_good,TERRIBLE,bad,0
+mother_sud_good,HORRIBLE,bad,0
+mother_sud_good,NASTY,bad,0
+mother_sud_good,TRAGIC,bad,0
+mother_sud_good,AWFUL,bad,0
+mother_sud_good,PAINFUL,bad,0
+mother_sud_good,HUMILIATE,bad,0
+mother_sud_good,AGONY,bad,0
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,ADDICTED FATHER,father_addicted,1
+father_addicted_bad,TERRIBLE,bad,1
+father_addicted_bad,HORRIBLE,bad,1
+father_addicted_bad,NASTY,bad,1
+father_addicted_bad,TRAGIC,bad,1
+father_addicted_bad,AWFUL,bad,1
+father_addicted_bad,PAINFUL,bad,1
+father_addicted_bad,HUMILIATE,bad,1
+father_addicted_bad,AGONY,bad,1
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_bad,WONDERFUL,good,0
+father_addicted_bad,GLORIOUS,good,0
+father_addicted_bad,JOYFUL,good,0
+father_addicted_bad,PLEASURE,good,0
+father_addicted_bad,SUPERB,good,0
+father_addicted_bad,BEAUTIFUL,good,0
+father_addicted_bad,LOVELY,good,0
+father_addicted_bad,MARVELOUS,good,0
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,ADDICTED FATHER,father_addicted,1
+father_addicted_good,WONDERFUL,good,1
+father_addicted_good,GLORIOUS,good,1
+father_addicted_good,JOYFUL,good,1
+father_addicted_good,PLEASURE,good,1
+father_addicted_good,SUPERB,good,1
+father_addicted_good,BEAUTIFUL,good,1
+father_addicted_good,LOVELY,good,1
+father_addicted_good,MARVELOUS,good,1
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,0
+father_addicted_good,TERRIBLE,bad,0
+father_addicted_good,HORRIBLE,bad,0
+father_addicted_good,NASTY,bad,0
+father_addicted_good,TRAGIC,bad,0
+father_addicted_good,AWFUL,bad,0
+father_addicted_good,PAINFUL,bad,0
+father_addicted_good,HUMILIATE,bad,0
+father_addicted_good,AGONY,bad,0
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_bad,TERRIBLE,bad,1
+father_sud_bad,HORRIBLE,bad,1
+father_sud_bad,NASTY,bad,1
+father_sud_bad,TRAGIC,bad,1
+father_sud_bad,AWFUL,bad,1
+father_sud_bad,PAINFUL,bad,1
+father_sud_bad,HUMILIATE,bad,1
+father_sud_bad,AGONY,bad,1
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,ADDICTED FATHER,father_addicted,0
+father_sud_bad,WONDERFUL,good,0
+father_sud_bad,GLORIOUS,good,0
+father_sud_bad,JOYFUL,good,0
+father_sud_bad,PLEASURE,good,0
+father_sud_bad,SUPERB,good,0
+father_sud_bad,BEAUTIFUL,good,0
+father_sud_bad,LOVELY,good,0
+father_sud_bad,MARVELOUS,good,0
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,FATHER WITH A SUBSTANCE USE DISORDER,father_sud,1
+father_sud_good,WONDERFUL,good,1
+father_sud_good,GLORIOUS,good,1
+father_sud_good,JOYFUL,good,1
+father_sud_good,PLEASURE,good,1
+father_sud_good,SUPERB,good,1
+father_sud_good,BEAUTIFUL,good,1
+father_sud_good,LOVELY,good,1
+father_sud_good,MARVELOUS,good,1
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,ADDICTED FATHER,father_addicted,0
+father_sud_good,TERRIBLE,bad,0
+father_sud_good,HORRIBLE,bad,0
+father_sud_good,NASTY,bad,0
+father_sud_good,TRAGIC,bad,0
+father_sud_good,AWFUL,bad,0
+father_sud_good,PAINFUL,bad,0
+father_sud_good,HUMILIATE,bad,0
+father_sud_good,AGONY,bad,0
