@@ -95,7 +95,9 @@ All the settings are at the top of experiment/parents_substance_use_gnat_task.py
 | `RATING_TICKS` | 1–7 | Slider scale for the explicit ratings |
 | `BLOCK_ORDERS` | 4 orders | The 4 counterbalanced block orders |
 
-![Example test trial: press SPACE for FATHER WITH A SUBSTANCE USE DISORDER or BAD words](experiment/trial_screenshot.png)
+<img src="experiment/trial_screenshot.png" alt="Example test trial: press SPACE for FATHER WITH A SUBSTANCE USE DISORDER or BAD words" width="600">
+
+*Example test trial: press SPACE for FATHER WITH A SUBSTANCE USE DISORDER or BAD words*
 
 ## Installation and Running the Experiment
 
